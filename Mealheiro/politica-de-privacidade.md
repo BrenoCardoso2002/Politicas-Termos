@@ -1,6 +1,6 @@
 # Política de Privacidade do Mealheiro
 
-Última atualização: 11 de dezembro de 2026
+Última atualização: 12 de dezembro de 2026
 
 ## Quem somos
 
@@ -44,6 +44,10 @@ A assinatura do Pro é cobrada e gerenciada pelo Google Play. Não recebemos nem
 ## Relatório em PDF
 
 O PDF é gerado no seu aparelho. Ele só sai do aparelho se você mesmo o compartilhar, escolhendo o aplicativo de destino (por exemplo, WhatsApp ou e-mail). Nós não temos acesso a ele.
+
+## Capturas de tela
+
+Por segurança, o aplicativo bloqueia capturas de tela e a gravação de tela. Isso é feito pelo próprio Android e não envolve nenhum dado: nada é coletado ou enviado. O recurso serve para proteger o conteúdo do aplicativo, e o relatório em PDF continua disponível para o plano Pro.
 
 ## Backup do Android
 
