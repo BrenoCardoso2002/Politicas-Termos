@@ -59,7 +59,7 @@ O Mealheiro não é voltado a menores de 13 anos e não coleta dados de criança
 
 ## Seus direitos
 
-Como não guardamos dados pessoais seus, quase tudo está sob o seu controle direto no aparelho: apagar cofrinhos, limpar os dados do aplicativo, mudar a escolha de anúncios ou desinstalar. Pela LGPD, você também pode pedir informações sobre o tratamento dos seus dados, correção, eliminação e revogação do consentimento. Para os dados tratados pelo Google AdMob ou pelo Google Play, use os canais do próprio Google.
+O Mealheiro não guarda dados pessoais seus em servidores próprios; os anúncios e a assinatura são tratados pelo Google. Por isso, quase tudo está sob o seu controle direto no aparelho: apagar cofrinhos, limpar os dados do aplicativo, mudar a escolha de anúncios ou desinstalar. Pela LGPD, você também pode pedir informações sobre o tratamento dos seus dados, correção, eliminação e revogação do consentimento. Para os dados tratados pelo Google AdMob ou pelo Google Play, use os canais do próprio Google.
 
 ## Mudanças nesta política
 
