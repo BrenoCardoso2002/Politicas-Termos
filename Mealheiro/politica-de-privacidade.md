@@ -1,6 +1,6 @@
 # Política de Privacidade do Mealheiro
 
-Última atualização: 12 de dezembro de 2026
+Última atualização: 14 de dezembro de 2026
 
 ## Quem somos
 
@@ -47,11 +47,11 @@ O PDF é gerado no seu aparelho. Ele só sai do aparelho se você mesmo o compar
 
 ## Capturas de tela
 
-Por segurança, o aplicativo bloqueia capturas de tela e a gravação de tela. Isso é feito pelo próprio Android e não envolve nenhum dado: nada é coletado ou enviado. O recurso serve para proteger o conteúdo do aplicativo, e o relatório em PDF continua disponível para o plano Pro.
+O aplicativo bloqueia capturas de tela e gravações de tela enquanto está aberto. Isso protege o relatório em PDF do plano Pro, que não deve ser substituído por uma imagem da tela, e também mantém os valores que você digitou fora de imagens tiradas sem querer. O bloqueio não coleta nenhum dado: é só uma proteção do Android. Por causa dele, a tela do aplicativo também aparece escura na lista de aplicativos recentes. Se você precisar guardar um resultado, use o relatório em PDF do plano Pro.
 
 ## Backup do Android
 
-O Android pode incluir os dados do aplicativo no backup automático da sua conta do Google, conforme as configurações do seu aparelho. Esse backup é feito e controlado pelo Google e pelo seu aparelho, não por nós.
+O Android pode incluir os cofrinhos salvos no backup automático da sua conta do Google, conforme as configurações do seu aparelho. As preferências do aplicativo (tema, escolha de anúncios e informação do Pro) ficam fora do backup: em um aparelho novo, o aplicativo pergunta de novo sobre anúncios e confere a assinatura direto no Google Play. Esse backup é feito e controlado pelo Google e pelo seu aparelho, não por nós.
 
 ## Crianças
 
